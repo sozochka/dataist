@@ -1,0 +1,547 @@
+[
+  {
+    "path": "assets/characters/hero-pixel-dossier.png",
+    "nodeId": "1829:3297",
+    "hash": "9b04cdbf891ea4992b360949da26528c1534559a",
+    "width": 478,
+    "height": 501,
+    "transparent": true,
+    "bytes": 287372,
+    "sha256": "0242509919b92206cd127116d3b55d48d0cf1c5945701f96aa90734405e425fa",
+    "figmaUrl": "https://www.figma.com/design/5f0UUlTrFHssNdFbnc0Xuw/Диплом?node-id=1829-3297"
+  },
+  {
+    "path": "assets/characters/hero-boss-document.png",
+    "nodeId": "1829:3300",
+    "hash": "cb969aeefbdc22e66e0d61f40354ef528b4d4dbc",
+    "width": 509,
+    "height": 505,
+    "transparent": true,
+    "bytes": 286616,
+    "sha256": "47ef109c6efa2a8602958f4276b5b719db90bc39f07263dbb784c563fe452f16",
+    "figmaUrl": "https://www.figma.com/design/5f0UUlTrFHssNdFbnc0Xuw/Диплом?node-id=1829-3300"
+  },
+  {
+    "path": "assets/characters/hero-hyparik-after.png",
+    "nodeId": "1837:3555",
+    "hash": "7ff436076b11fc41a4178004dbfa5ccdd387dab1",
+    "width": 400,
+    "height": 505,
+    "transparent": true,
+    "bytes": 240729,
+    "sha256": "d7b06b6fbebe420fd8634dcb39ec5bf447ce9b9633fa1826a4b1a99b7e8f32e3",
+    "figmaUrl": "https://www.figma.com/design/5f0UUlTrFHssNdFbnc0Xuw/Диплом?node-id=1837-3555"
+  },
+  {
+    "path": "assets/characters/move-boss-rollback.png",
+    "nodeId": "1830:3351",
+    "hash": "07d0d3978dfd937f4ee0d024916b2aa606fa2b8a",
+    "width": 590,
+    "height": 563,
+    "transparent": true,
+    "bytes": 299027,
+    "sha256": "edae1db3d7bfcf5f67e3b22c28eec7cc22f817891ed3d79fbb9af2c5fed911df",
+    "figmaUrl": "https://www.figma.com/design/5f0UUlTrFHssNdFbnc0Xuw/Диплом?node-id=1830-3351"
+  },
+  {
+    "path": "assets/characters/pixel.png",
+    "nodeId": "1831:3396",
+    "hash": "ac6abc384e3c00901b67c014682eade9f551394a",
+    "width": 1230,
+    "height": 1278,
+    "transparent": true,
+    "bytes": 1697720,
+    "sha256": "feadc73c7656f5ecaf6552aa791221f40afb3ebf4584df8cb994be37013169f7",
+    "figmaUrl": "https://www.figma.com/design/5f0UUlTrFHssNdFbnc0Xuw/Диплом?node-id=1831-3396"
+  },
+  {
+    "path": "assets/characters/boss.png",
+    "nodeId": "1831:3403",
+    "hash": "8f23cb52779ea26b6f7459bf015a097b8ef23e04",
+    "width": 992,
+    "height": 1586,
+    "transparent": true,
+    "bytes": 1739242,
+    "sha256": "b2d682380049815b519ab46a919333553ca74ce2aec44b3ad023b3685141eee8",
+    "figmaUrl": "https://www.figma.com/design/5f0UUlTrFHssNdFbnc0Xuw/Диплом?node-id=1831-3403"
+  },
+  {
+    "path": "assets/characters/hyparik-megaphone.png",
+    "nodeId": "1831:3410",
+    "hash": "53c1ec4fba788c7a6d31a44b9cf44e0209155df6",
+    "width": 505,
+    "height": 534,
+    "transparent": true,
+    "bytes": 300132,
+    "sha256": "9f5fb5c1c47ddc402e93166cd2870a2c31cc695d1040a2916b5eacb639caf242",
+    "figmaUrl": "https://www.figma.com/design/5f0UUlTrFHssNdFbnc0Xuw/Диплом?node-id=1831-3410"
+  },
+  {
+    "path": "assets/characters/marzhik.png",
+    "nodeId": "1831:3417",
+    "hash": "8d8c61212c1e1b1c145f3d4ce71e73fcb8cea39f",
+    "width": 1230,
+    "height": 1278,
+    "transparent": true,
+    "bytes": 1555698,
+    "sha256": "204f8d046caa8fbb453797cbbd35d7d7bf5365ca3fb816236e0df011457e296b",
+    "figmaUrl": "https://www.figma.com/design/5f0UUlTrFHssNdFbnc0Xuw/Диплом?node-id=1831-3417"
+  },
+  {
+    "path": "assets/characters/metrik.png",
+    "nodeId": "1831:3424",
+    "hash": "2ed5036d4f1765a39a6c1529744ff910fe439f8f",
+    "width": 437,
+    "height": 534,
+    "transparent": true,
+    "bytes": 240379,
+    "sha256": "c520af92b92014c3464f8d1ffae277b6dd50bdb4c7b40e7cc13057a616efcfe0",
+    "figmaUrl": "https://www.figma.com/design/5f0UUlTrFHssNdFbnc0Xuw/Диплом?node-id=1831-3424"
+  },
+  {
+    "path": "assets/characters/patch.png",
+    "nodeId": "1831:3431",
+    "hash": "7d0ec7a1df0516975d8b6df0c7e27bfe5cbf3ae3",
+    "width": 1199,
+    "height": 1312,
+    "transparent": true,
+    "bytes": 1683737,
+    "sha256": "f545f5dba7f20351509a7c1973cd998d04df84d7ba0733466da7e7ef41df5036",
+    "figmaUrl": "https://www.figma.com/design/5f0UUlTrFHssNdFbnc0Xuw/Диплом?node-id=1831-3431"
+  },
+  {
+    "path": "assets/characters/ladik.png",
+    "nodeId": "1831:3438",
+    "hash": "a3c8da91bf74377ecc8e27ba5d4f139f4b8f12a1",
+    "width": 1230,
+    "height": 1278,
+    "transparent": true,
+    "bytes": 1822291,
+    "sha256": "383b0c4bd0833ed4df2349077e954ab66134936a85de9a05ec8232a5b7f66b0d",
+    "figmaUrl": "https://www.figma.com/design/5f0UUlTrFHssNdFbnc0Xuw/Диплом?node-id=1831-3438"
+  },
+  {
+    "path": "assets/characters/coffee-marzhik-clues.png",
+    "nodeId": "1950:5884",
+    "hash": "36dcdf223b3119a36645d5fc2ab39e9e70ff094c",
+    "width": 1231,
+    "height": 1278,
+    "transparent": true,
+    "bytes": 1443186,
+    "sha256": "833356024f941e2ae0811b2743f32eba6d1336ca684d005deef9099d5db2585c",
+    "figmaUrl": "https://www.figma.com/design/5f0UUlTrFHssNdFbnc0Xuw/Диплом?node-id=1950-5884"
+  },
+  {
+    "path": "assets/characters/coffee-pixel-dossier.png",
+    "nodeId": "1950:5995",
+    "hash": "ac0236c22af759f0bbdd29e9e0c1c8a5b31bb476",
+    "width": 1230,
+    "height": 1278,
+    "transparent": true,
+    "bytes": 1245230,
+    "sha256": "c1a04471c942c2eb4809136ee40b552f79f55ba631912cab19e3908525128b10",
+    "figmaUrl": "https://www.figma.com/design/5f0UUlTrFHssNdFbnc0Xuw/Диплом?node-id=1950-5995"
+  },
+  {
+    "path": "assets/characters/coffee-hyparik-check.png",
+    "nodeId": "1950:6035",
+    "hash": "5f470a5a0da0944cc2d3b23d8821b78e45600dde",
+    "width": 1219,
+    "height": 1290,
+    "transparent": true,
+    "bytes": 1167166,
+    "sha256": "027244a8a311ae118aaab511314fc11ea467a15318ea95531b0dff047a55ee60",
+    "figmaUrl": "https://www.figma.com/design/5f0UUlTrFHssNdFbnc0Xuw/Диплом?node-id=1950-6035"
+  },
+  {
+    "path": "assets/characters/coffee-boss-result.png",
+    "nodeId": "1950:6106",
+    "hash": "5e01c4d2cc7a0270c12237d1451de0d4566f31bd",
+    "width": 1024,
+    "height": 1536,
+    "transparent": true,
+    "bytes": 1728179,
+    "sha256": "be6201c84672ac1db0aeaae1c73c9ed64bb7804a2071f4db817de2b8246d0d92",
+    "figmaUrl": "https://www.figma.com/design/5f0UUlTrFHssNdFbnc0Xuw/Диплом?node-id=1950-6106"
+  },
+  {
+    "path": "assets/brand/logo.png",
+    "nodeId": "1829:3250",
+    "width": 217,
+    "height": 24,
+    "transparent": true,
+    "bytes": 2409,
+    "sha256": "61cf4b6e80c0368b4f8e44198e9749b4efa68377a9ab372ca3e043c1619f999d",
+    "figmaUrl": "https://www.figma.com/design/5f0UUlTrFHssNdFbnc0Xuw/Диплом?node-id=1829-3250"
+  },
+  {
+    "path": "assets/graphics/folder-open.png",
+    "nodeId": "1811:3097",
+    "width": 590,
+    "height": 453,
+    "transparent": true,
+    "bytes": 246239,
+    "sha256": "e5494b49c2739b3a61643577f98a9eb1888de51e410ae40f8c8f3f2081eb0cc8",
+    "figmaUrl": "https://www.figma.com/design/5f0UUlTrFHssNdFbnc0Xuw/Диплом?node-id=1811-3097"
+  },
+  {
+    "path": "assets/graphics/folder-front.png",
+    "nodeId": "1811:3106",
+    "width": 500,
+    "height": 254,
+    "transparent": true,
+    "bytes": 101168,
+    "sha256": "18c2be8b9a1ce23e2d010fb2250891f8c941b2685f24d609083dfbc4b99014b7",
+    "figmaUrl": "https://www.figma.com/design/5f0UUlTrFHssNdFbnc0Xuw/Диплом?node-id=1811-3106"
+  },
+  {
+    "path": "assets/graphics/folder-closed.png",
+    "nodeId": "1811:3111",
+    "width": 582,
+    "height": 450,
+    "transparent": true,
+    "bytes": 243663,
+    "sha256": "85687ea3a986ecedb877d87d846f1ac7251d5dfa78c2890a130081fa9e15da5f",
+    "figmaUrl": "https://www.figma.com/design/5f0UUlTrFHssNdFbnc0Xuw/Диплом?node-id=1811-3111"
+  },
+  {
+    "path": "assets/graphics/hero-hills.png",
+    "nodeId": "1829:3246",
+    "width": 1328,
+    "height": 248,
+    "transparent": true,
+    "bytes": 6451,
+    "sha256": "316180187473d74c7e24bf2061bbc13f697b4b03aa6655d513f8612053dd9379",
+    "figmaUrl": "https://www.figma.com/design/5f0UUlTrFHssNdFbnc0Xuw/Диплом?node-id=1829-3246"
+  },
+  {
+    "path": "assets/graphics/hero-trend.png",
+    "nodeId": "1845:5304",
+    "width": 649,
+    "height": 390,
+    "transparent": true,
+    "bytes": 31244,
+    "sha256": "f06864595499f355d4d7bde1702a4e4edf3a6b1a9b714a0f521d2b78c0dad270",
+    "figmaUrl": "https://www.figma.com/design/5f0UUlTrFHssNdFbnc0Xuw/Диплом?node-id=1845-5304"
+  },
+  {
+    "path": "assets/screens/coffee-entry.png",
+    "nodeId": "1831:3452",
+    "width": 367,
+    "height": 573,
+    "transparent": true,
+    "bytes": 164998,
+    "sha256": "dbc2b79351b2819db159ab5bbe94172823ebd3a2bf05f2d1599a08b7c7cd57e1",
+    "figmaUrl": "https://www.figma.com/design/5f0UUlTrFHssNdFbnc0Xuw/Диплом?node-id=1831-3452"
+  },
+  {
+    "path": "assets/screens/coffee-promo-check.png",
+    "nodeId": "1831:3506",
+    "width": 387,
+    "height": 579,
+    "transparent": true,
+    "bytes": 184022,
+    "sha256": "c15a2745e045e3a5457dd9fd7b8fb6422f72fb832a386aa8dc9c1bdb0bfc6566",
+    "figmaUrl": "https://www.figma.com/design/5f0UUlTrFHssNdFbnc0Xuw/Диплом?node-id=1831-3506"
+  },
+  {
+    "path": "assets/screens/coffee-bonus-decision.png",
+    "nodeId": "1831:3555",
+    "width": 389,
+    "height": 543,
+    "transparent": true,
+    "bytes": 153671,
+    "sha256": "f1613771e374cd822c2719385f486284c19bb5319d9cd6ddbc9183423976e4a8",
+    "figmaUrl": "https://www.figma.com/design/5f0UUlTrFHssNdFbnc0Xuw/Диплом?node-id=1831-3555"
+  },
+  {
+    "path": "assets/screens/coffee-receipt.png",
+    "nodeId": "1831:3328",
+    "width": 359,
+    "height": 411,
+    "transparent": true,
+    "bytes": 113540,
+    "sha256": "37e3f49c0c7d81b9323a421bcf161fb9f372f9e2208b5c5fb671eae669b408ac",
+    "figmaUrl": "https://www.figma.com/design/5f0UUlTrFHssNdFbnc0Xuw/Диплом?node-id=1831-3328"
+  },
+  {
+    "path": "reference/desktop.png",
+    "nodeId": "1829:3241",
+    "width": 1440,
+    "height": 5380,
+    "transparent": false,
+    "bytes": 2234998,
+    "sha256": "607da8f4cbd53e057b68d89dfd223bc029cef28f253e837962c79c6074163e49",
+    "figmaUrl": "https://www.figma.com/design/5f0UUlTrFHssNdFbnc0Xuw/Диплом?node-id=1829-3241"
+  },
+  {
+    "path": "reference/move-variants.png",
+    "nodeId": "1830:3412",
+    "width": 1400,
+    "height": 2432,
+    "transparent": false,
+    "bytes": 881271,
+    "sha256": "f4f1691dc2753f39aea69952eb77d3ef58ae4251b280acae03e3d369341d5ff9",
+    "figmaUrl": "https://www.figma.com/design/5f0UUlTrFHssNdFbnc0Xuw/Диплом?node-id=1830-3412"
+  },
+  {
+    "path": "reference/tabs.png",
+    "nodeId": "1831:3596",
+    "width": 1400,
+    "height": 2372,
+    "transparent": false,
+    "bytes": 1324968,
+    "sha256": "c3dc72b57a61f86c3f22934cc3cb1d4e7fc5f302d246e703f40e5f279faf2f16",
+    "figmaUrl": "https://www.figma.com/design/5f0UUlTrFHssNdFbnc0Xuw/Диплом?node-id=1831-3596"
+  },
+  {
+    "path": "reference/hero-collected.png",
+    "nodeId": "1837:3515",
+    "width": 1440,
+    "height": 930,
+    "transparent": false,
+    "bytes": 462613,
+    "sha256": "d413bde56b7d70ef4b22a521bf5c930ae98d667ef76b961a904f776de9a6ff52",
+    "figmaUrl": "https://www.figma.com/design/5f0UUlTrFHssNdFbnc0Xuw/Диплом?node-id=1837-3515"
+  },
+  {
+    "path": "reference/clue-layouts.png",
+    "nodeId": "1838:3612",
+    "width": 1400,
+    "height": 1392,
+    "transparent": false,
+    "bytes": 356362,
+    "sha256": "4158cbd8a79c21db8864da86b004ba66a2ff62f90afc1597d860e0f87b81c57b",
+    "figmaUrl": "https://www.figma.com/design/5f0UUlTrFHssNdFbnc0Xuw/Диплом?node-id=1838-3612"
+  },
+  {
+    "path": "assets/screens/new-entry.png",
+    "nodeId": "1889:2377",
+    "width": 780,
+    "height": 1688,
+    "transparent": false,
+    "bytes": 314824,
+    "sha256": "eae4b0aebe8bd49aac3290db78c26dd89ae821a9cb62a167c72ed188eb083931",
+    "figmaUrl": "https://www.figma.com/design/5f0UUlTrFHssNdFbnc0Xuw/Диплом?node-id=1889-2377"
+  },
+  {
+    "path": "assets/screens/new-marketing.png",
+    "nodeId": "1889:2863",
+    "width": 780,
+    "height": 1688,
+    "transparent": false,
+    "bytes": 305042,
+    "sha256": "1d64735389d3ad5cea9cf02972aaf759d311dffd33fb0fabf0632c6380c1b38d",
+    "figmaUrl": "https://www.figma.com/design/5f0UUlTrFHssNdFbnc0Xuw/Диплом?node-id=1889-2863"
+  },
+  {
+    "path": "assets/screens/new-rule.png",
+    "nodeId": "1889:3396",
+    "width": 780,
+    "height": 1688,
+    "transparent": false,
+    "bytes": 126111,
+    "sha256": "98da9dccfcbd376ed59c4a877ac698fb65acfeee822a11cea464da6e7aebacd2",
+    "figmaUrl": "https://www.figma.com/design/5f0UUlTrFHssNdFbnc0Xuw/Диплом?node-id=1889-3396"
+  },
+  {
+    "path": "assets/screens/new-receipt.png",
+    "nodeId": "1889:2905",
+    "width": 780,
+    "height": 1688,
+    "transparent": false,
+    "bytes": 224076,
+    "sha256": "6cbf243f882855a26c38ff932d79c6334efd171a98a2d2d0442dfcd624cb0968",
+    "figmaUrl": "https://www.figma.com/design/5f0UUlTrFHssNdFbnc0Xuw/Диплом?node-id=1889-2905"
+  },
+  {
+    "path": "assets/screens/preview-background.png",
+    "nodeId": "2001:11301",
+    "width": 1328,
+    "height": 596,
+    "transparent": false,
+    "bytes": 67861,
+    "sha256": "17610a08bf3243db37e9c9408e33c190786b0a02a27e03801cd212668233f696",
+    "figmaUrl": "https://www.figma.com/design/5f0UUlTrFHssNdFbnc0Xuw/Диплом?node-id=2001-11301"
+  },
+  {
+    "path": "assets/case/grounded/formula.webp",
+    "nodeId": "1957:6110",
+    "width": 900,
+    "height": 935,
+    "transparent": true,
+    "bytes": 99604,
+    "sha256": "42499a9df18c43dfadc1d7f5ae1c6ac69fc1cc7e3ac586fe66e8d1810d8fc0aa",
+    "figmaUrl": "https://www.figma.com/design/5f0UUlTrFHssNdFbnc0Xuw/Диплом?node-id=1957-6110"
+  },
+  {
+    "path": "assets/case/grounded/formula-one.webp",
+    "nodeId": "1957:6200",
+    "width": 900,
+    "height": 935,
+    "transparent": true,
+    "bytes": 92930,
+    "sha256": "8fbc0170f516be4157a036a2ef199b9171c2c24679835dbdc1bc750788c816fc",
+    "figmaUrl": "https://www.figma.com/design/5f0UUlTrFHssNdFbnc0Xuw/Диплом?node-id=1957-6200"
+  },
+  {
+    "path": "assets/case/grounded/compare.webp",
+    "nodeId": "1957:6200",
+    "width": 900,
+    "height": 935,
+    "transparent": true,
+    "bytes": 92930,
+    "sha256": "8fbc0170f516be4157a036a2ef199b9171c2c24679835dbdc1bc750788c816fc",
+    "figmaUrl": "https://www.figma.com/design/5f0UUlTrFHssNdFbnc0Xuw/Диплом?node-id=1957-6200"
+  },
+  {
+    "path": "assets/case/grounded/compare-ok.webp",
+    "nodeId": "1957:6200",
+    "width": 900,
+    "height": 935,
+    "transparent": true,
+    "bytes": 92930,
+    "sha256": "8fbc0170f516be4157a036a2ef199b9171c2c24679835dbdc1bc750788c816fc",
+    "figmaUrl": "https://www.figma.com/design/5f0UUlTrFHssNdFbnc0Xuw/Диплом?node-id=1957-6200"
+  },
+  {
+    "path": "assets/case/grounded/ad.webp",
+    "nodeId": "1957:6698",
+    "width": 505,
+    "height": 534,
+    "transparent": true,
+    "bytes": 38062,
+    "sha256": "77206433d707c40ff48b81535ad9f648f44f3038fe7812ad2391795ed3a77e8a",
+    "figmaUrl": "https://www.figma.com/design/5f0UUlTrFHssNdFbnc0Xuw/Диплом?node-id=1957-6698"
+  },
+  {
+    "path": "assets/case/grounded/ad-ok.webp",
+    "nodeId": "1957:6925",
+    "width": 900,
+    "height": 952,
+    "transparent": true,
+    "bytes": 98354,
+    "sha256": "52de5c71f2773be36b46f3d4cacc2290c655d0d2c5916159b3b910f7e57124e0",
+    "figmaUrl": "https://www.figma.com/design/5f0UUlTrFHssNdFbnc0Xuw/Диплом?node-id=1957-6925"
+  },
+  {
+    "path": "assets/case/grounded/receipt.webp",
+    "nodeId": "1957:7331",
+    "width": 900,
+    "height": 934,
+    "transparent": true,
+    "bytes": 98380,
+    "sha256": "94d4f4379b3c0118e4396085b66d18d7fb592262343a022710078061195c3c17",
+    "figmaUrl": "https://www.figma.com/design/5f0UUlTrFHssNdFbnc0Xuw/Диплом?node-id=1957-7331"
+  },
+  {
+    "path": "assets/case/grounded/receipt-price.webp",
+    "nodeId": "1957:7331",
+    "width": 900,
+    "height": 934,
+    "transparent": true,
+    "bytes": 98380,
+    "sha256": "94d4f4379b3c0118e4396085b66d18d7fb592262343a022710078061195c3c17",
+    "figmaUrl": "https://www.figma.com/design/5f0UUlTrFHssNdFbnc0Xuw/Диплом?node-id=1957-7331"
+  },
+  {
+    "path": "assets/case/grounded/receipt-basket.webp",
+    "nodeId": "1957:7687",
+    "width": 900,
+    "height": 934,
+    "transparent": true,
+    "bytes": 89946,
+    "sha256": "42c0cadef40fc7cc33a106ac5c9a35187813ece0377c9ed5b5fd3e4c46aeb398",
+    "figmaUrl": "https://www.figma.com/design/5f0UUlTrFHssNdFbnc0Xuw/Диплом?node-id=1957-7687"
+  },
+  {
+    "path": "assets/case/grounded/receipt-ok.webp",
+    "nodeId": "1957:7867",
+    "width": 900,
+    "height": 934,
+    "transparent": true,
+    "bytes": 99640,
+    "sha256": "ee1a1f5fa29b36a430a2a52e57d54890e0fe11a5ed2c90c6374e1bc5a37b404a",
+    "figmaUrl": "https://www.figma.com/design/5f0UUlTrFHssNdFbnc0Xuw/Диплом?node-id=1957-7867"
+  },
+  {
+    "path": "assets/case/grounded/team.webp",
+    "nodeId": "1957:8053",
+    "width": 437,
+    "height": 534,
+    "transparent": true,
+    "bytes": 32350,
+    "sha256": "7f56e7b7dd8dc27e64ba3a36516c7492843d66983ef0fa12c75425454506d182",
+    "figmaUrl": "https://www.figma.com/design/5f0UUlTrFHssNdFbnc0Xuw/Диплом?node-id=1957-8053"
+  },
+  {
+    "path": "assets/case/grounded/team-wrong.webp",
+    "nodeId": "1957:8169",
+    "width": 900,
+    "height": 934,
+    "transparent": true,
+    "bytes": 100646,
+    "sha256": "ce09ecf4dc2fc129041812b4e0a9f72328be3494b2a3eb5fdb81f3636ee78c1d",
+    "figmaUrl": "https://www.figma.com/design/5f0UUlTrFHssNdFbnc0Xuw/Диплом?node-id=1957-8169"
+  },
+  {
+    "path": "assets/case/grounded/team-ok.webp",
+    "nodeId": "1957:8291",
+    "width": 900,
+    "height": 934,
+    "transparent": true,
+    "bytes": 100322,
+    "sha256": "ac5bd24f43b4307bd2943f609620b3ed766a43a8a68f27b29869e8294244c15a",
+    "figmaUrl": "https://www.figma.com/design/5f0UUlTrFHssNdFbnc0Xuw/Диплом?node-id=1957-8291"
+  },
+  {
+    "path": "assets/case/grounded/review.webp",
+    "nodeId": "1957:8291",
+    "width": 900,
+    "height": 934,
+    "transparent": true,
+    "bytes": 100322,
+    "sha256": "ac5bd24f43b4307bd2943f609620b3ed766a43a8a68f27b29869e8294244c15a",
+    "figmaUrl": "https://www.figma.com/design/5f0UUlTrFHssNdFbnc0Xuw/Диплом?node-id=1957-8291"
+  },
+  {
+    "path": "assets/case/grounded/rule.webp",
+    "nodeId": "1957:8419",
+    "width": 667,
+    "height": 1000,
+    "transparent": true,
+    "bytes": 82278,
+    "sha256": "0e7ef2434948b086813836063329d002af6206b4c9d5755d27ab9b51e420f7ee",
+    "figmaUrl": "https://www.figma.com/design/5f0UUlTrFHssNdFbnc0Xuw/Диплом?node-id=1957-8419"
+  },
+  {
+    "path": "assets/case/grounded/rule-ok.webp",
+    "nodeId": "1957:8645",
+    "width": 667,
+    "height": 1000,
+    "transparent": true,
+    "bytes": 78718,
+    "sha256": "35a7a722ad88dd8b318a54860b56a6848aa37b9a5f76732520275f37b757866a",
+    "figmaUrl": "https://www.figma.com/design/5f0UUlTrFHssNdFbnc0Xuw/Диплом?node-id=1957-8645"
+  },
+  {
+    "path": "assets/case/grounded/final.webp",
+    "nodeId": "1957:8735",
+    "width": 900,
+    "height": 935,
+    "transparent": true,
+    "bytes": 98420,
+    "sha256": "15b6ae76fe1ee97efab0b99a035f3969d96442bffb31d3200f21fd1eee9bec91",
+    "figmaUrl": "https://www.figma.com/design/5f0UUlTrFHssNdFbnc0Xuw/Диплом?node-id=1957-8735"
+  },
+  {
+    "path": "assets/case/grounded/pause.webp",
+    "nodeId": "1957:8901",
+    "width": 900,
+    "height": 935,
+    "transparent": true,
+    "bytes": 86598,
+    "sha256": "fc1676994b40af2c69827700133b18ae4c702bbb9c4ed65a6bedae6330987ef6",
+    "figmaUrl": "https://www.figma.com/design/5f0UUlTrFHssNdFbnc0Xuw/Диплом?node-id=1957-8901"
+  }
+]

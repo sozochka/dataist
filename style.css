@@ -165,3 +165,16 @@ body>.nav{height:var(--nav-height);min-height:var(--nav-height);padding:9px 12px
  .hero-scene .hero-copy h1 em{font-size:1.1em}
  .hero-scene .hero-copy p{max-width:320px;margin:17px auto 5px}
 }
+
+/* V14 — beta signup link, no external iframe or blank loading area. */
+.signup{position:relative;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);align-items:center;gap:clamp(24px,4vw,60px);background:#dff4e9;border:1px solid #b6e3d2;border-radius:36px;padding:clamp(28px,5vw,64px);margin-bottom:28px;scroll-margin-top:100px;overflow:hidden}
+.signup h2{font-size:clamp(34px,4vw,60px);line-height:1.04;font-weight:850}
+.signup-copy{position:relative;z-index:2}
+.signup-copy p{font-size:clamp(16px,1.4vw,20px);margin:18px 0 25px;max-width:480px}
+.signup-btn{gap:12px;min-height:56px}
+.signup-btn svg{width:20px;height:20px;flex:none}
+.signup-art{position:relative;min-width:0;height:clamp(200px,24vw,310px);isolation:isolate}
+.signup-art-circle{position:absolute;background:#b8e4d4;inset:10% 12% 2% 12%;border-radius:50%;z-index:-1}
+.signup-folder{position:absolute;width:72%;max-height:92%;object-fit:contain;object-position:center bottom;left:2%;bottom:1%;filter:drop-shadow(0 12px 12px #073d401c)}
+.signup-character{position:absolute;width:45%;max-height:100%;object-fit:contain;object-position:center bottom;right:2%;bottom:0;filter:drop-shadow(0 8px 5px #073d4020)}
+@media(max-width:800px){.signup{grid-template-columns:1fr;gap:16px;padding:26px 20px;margin-bottom:18px;border-radius:28px}.signup h2{font-size:clamp(30px,8.5vw,44px)}.signup-copy p{margin:12px 0 20px}.signup-btn{width:100%;min-height:56px}.signup-art{height:clamp(145px,44vw,230px);width:min(100%,420px);margin-inline:auto}}
